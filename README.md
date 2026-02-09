@@ -15,6 +15,4 @@ Este projeto explora o uso de algoritmos de classificação para prever se um ca
 4. **Modelagem**: Comparação entre `LinearSVC`, `SVC` (com kernel não linear) e `DecisionTreeClassifier`.
 5. **Visualização**: Exportação da estrutura da Árvore de Decisão para entender as regras de negócio do modelo.
 
-## 🚀 Como Executar
-Basta clonar o repositório e executar o script Python ou o Notebook. Certifique-se de ter as bibliotecas instaladas:
-`pip install pandas scikit-learn graphviz`
+
